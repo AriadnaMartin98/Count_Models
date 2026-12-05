@@ -10,5 +10,5 @@ This folder contains the functions to:
 
 
 **For more information and citations:**
-> **Martín, Ariadna and Jane, Robert ansd Wahl, Thomas, How Much Complexity Is Needed? A Comparison of Overdispersed Count Models for Storm Surge Data**. Available at: 
+> **Martín, A., Jane R., Wahl, T. Counting storms: Overdispersion and model selection for seasonal extreme events, Weather and Climate Extremes, Volume 54, 2026, 100978, ISSN 2212-0947** Available at: https://doi.org/10.1016/j.wace.2026.100978
 
